@@ -1,0 +1,859 @@
+[
+  {
+    "company_name": "Cedar Ridge Plumbing LLC",
+    "confidence_score": 100,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_agreement",
+        "points": 30
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "email_consistent",
+        "points": 10
+      },
+      {
+        "signal": "enrichment_self_confidence(84)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": true,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": true,
+      "enrichment_confidence": 84
+    },
+    "provenance": [
+      "mock://registry/ne/cedar-ridge-plumbing",
+      "mock://listing/cedar-ridge-plumbing",
+      "mock://enrichment/cedar-ridge-plumbing"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Bayview Auto Repair",
+    "confidence_score": 65,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(78)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": 78
+    },
+    "provenance": [
+      "mock://registry/wa/bayview-auto-repair",
+      "mock://enrichment/bayview-auto-repair"
+    ],
+    "candidate_channel_withheld": "karen@bayviewauto.com"
+  },
+  {
+    "company_name": "Sunbelt Roofing Co",
+    "confidence_score": 43,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "channel_corroborated",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(66)",
+        "points": 13
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": true,
+      "email_consistent": false,
+      "enrichment_confidence": 66
+    },
+    "provenance": [
+      "mock://listing/sunbelt-roofing",
+      "mock://enrichment/sunbelt-roofing"
+    ],
+    "candidate_channel_withheld": "+1-480-555-0133"
+  },
+  {
+    "company_name": "Riverside Print & Sign",
+    "confidence_score": 23,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(41)",
+        "points": 8
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": 41
+    },
+    "provenance": [
+      "mock://enrichment/riverside-print-sign"
+    ],
+    "candidate_channel_withheld": "info@riversideprint.biz"
+  },
+  {
+    "company_name": "Magnolia Family Dental",
+    "confidence_score": 30,
+    "score_breakdown": [
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [
+      "mock://listing/magnolia-family-dental"
+    ],
+    "candidate_channel_withheld": "+1-478-555-0117"
+  },
+  {
+    "company_name": "Northgate HVAC Services",
+    "confidence_score": 10,
+    "score_breakdown": [
+      {
+        "signal": "registry_agent_only",
+        "points": 10
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": true,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [
+      "mock://registry/oh/northgate-hvac"
+    ],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Pioneer Landscaping Inc",
+    "confidence_score": 100,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_agreement",
+        "points": 30
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "channel_corroborated",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(88)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": true,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": true,
+      "email_consistent": false,
+      "enrichment_confidence": 88
+    },
+    "provenance": [
+      "mock://registry/id/pioneer-landscaping",
+      "mock://listing/pioneer-landscaping",
+      "mock://enrichment/pioneer-landscaping"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Harbor Light Electric",
+    "confidence_score": 95,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_agreement",
+        "points": 30
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": true,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [
+      "mock://registry/ma/harbor-light-electric",
+      "mock://listing/harbor-light-electric"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Summit Pest Control",
+    "confidence_score": 23,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(38)",
+        "points": 8
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": 38
+    },
+    "provenance": [
+      "mock://enrichment/summit-pest-control"
+    ],
+    "candidate_channel_withheld": "contact@summitpest.io"
+  },
+  {
+    "company_name": "Greenfield Catering Group",
+    "confidence_score": 74,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "email_consistent",
+        "points": 10
+      },
+      {
+        "signal": "enrichment_self_confidence(72)",
+        "points": 14
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": true,
+      "enrichment_confidence": 72
+    },
+    "provenance": [
+      "mock://registry/mo/greenfield-catering",
+      "mock://enrichment/greenfield-catering"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Lakeside Auto Glass",
+    "confidence_score": 52,
+    "score_breakdown": [
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "email_consistent",
+        "points": 10
+      },
+      {
+        "signal": "enrichment_self_confidence(58)",
+        "points": 12
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": true,
+      "enrichment_confidence": 58
+    },
+    "provenance": [
+      "mock://listing/lakeside-auto-glass",
+      "mock://enrichment/lakeside-auto-glass"
+    ],
+    "candidate_channel_withheld": "jeff@lakesideglass.net"
+  },
+  {
+    "company_name": "Ironclad Welding Shop",
+    "confidence_score": 100,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_agreement",
+        "points": 30
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "channel_corroborated",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(81)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": true,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": true,
+      "email_consistent": false,
+      "enrichment_confidence": 81
+    },
+    "provenance": [
+      "mock://registry/pa/ironclad-welding",
+      "mock://listing/ironclad-welding",
+      "mock://enrichment/ironclad-welding"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Coastal Breeze Pool Service",
+    "confidence_score": 25,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_conflict",
+        "points": -40
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": false,
+      "name_conflict": true,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [
+      "mock://registry/fl/coastal-breeze-pool",
+      "mock://listing/coastal-breeze-pool"
+    ],
+    "candidate_channel_withheld": "+1-941-555-0146"
+  },
+  {
+    "company_name": "Redwood Cabinetry",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Anchor Marine Supply",
+    "confidence_score": 28,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(63)",
+        "points": 13
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": 63
+    },
+    "provenance": [
+      "mock://enrichment/anchor-marine"
+    ],
+    "candidate_channel_withheld": "+1-207-555-0138"
+  },
+  {
+    "company_name": "Desert Sky Solar",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Brookside Veterinary Clinic",
+    "confidence_score": 100,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "listing_named",
+        "points": 15
+      },
+      {
+        "signal": "name_agreement",
+        "points": 30
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "email_consistent",
+        "points": 10
+      },
+      {
+        "signal": "enrichment_self_confidence(86)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": true,
+      "name_agreement": true,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": true,
+      "enrichment_confidence": 86
+    },
+    "provenance": [
+      "mock://registry/tn/brookside-vet",
+      "mock://listing/brookside-vet",
+      "mock://enrichment/brookside-vet"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Cornerstone Masonry",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Velvet Thread Tailoring",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Frontier Towing & Recovery",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Blue Heron Landscaping",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Ace Mobile Locksmith",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Maple Leaf Bakery",
+    "confidence_score": 15,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [
+      "mock://listing/maple-leaf-bakery"
+    ],
+    "candidate_channel_withheld": "+1-802-555-0121"
+  },
+  {
+    "company_name": "Granite Peak Surveying",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Tidewater Plumbing & Heating",
+    "confidence_score": 75,
+    "score_breakdown": [
+      {
+        "signal": "registry_decision_maker",
+        "points": 35
+      },
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "email_consistent",
+        "points": 10
+      },
+      {
+        "signal": "enrichment_self_confidence(76)",
+        "points": 15
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": true,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": true,
+      "enrichment_confidence": 76
+    },
+    "provenance": [
+      "mock://registry/va/tidewater-plumbing",
+      "mock://enrichment/tidewater-plumbing"
+    ],
+    "candidate_channel_withheld": null
+  },
+  {
+    "company_name": "Sierra Vista Auto Body",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Hometown Hardware Co",
+    "confidence_score": 24,
+    "score_breakdown": [
+      {
+        "signal": "contact_channel",
+        "points": 15
+      },
+      {
+        "signal": "enrichment_self_confidence(44)",
+        "points": 9
+      }
+    ],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": true,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": 44
+    },
+    "provenance": [
+      "mock://enrichment/hometown-hardware"
+    ],
+    "candidate_channel_withheld": "info@hometownhardware.com"
+  },
+  {
+    "company_name": "Evergreen Tree Care",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Liberty Sign & Awning",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  },
+  {
+    "company_name": "Crescent Moon Cafe",
+    "confidence_score": 0,
+    "score_breakdown": [],
+    "evidence": {
+      "has_registry_decision_maker": false,
+      "has_registry_agent_only": false,
+      "has_listing_name": false,
+      "name_agreement": false,
+      "name_conflict": false,
+      "has_channel": false,
+      "channel_corroborated": false,
+      "email_consistent": false,
+      "enrichment_confidence": null
+    },
+    "provenance": [],
+    "candidate_channel_withheld": ""
+  }
+]
